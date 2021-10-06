@@ -3,6 +3,10 @@
 ## Descarga
 * [Descarga de Windows 11](https://www.microsoft.com/es-mx/software-download/windows11)
 
+# Instalación
+* [Formas de instalar Windows 11](https://support.microsoft.com/es-es/windows/formas-de-instalar-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e). Incluye cómo instalar Windows 11 en equipos sin TMP 2.0.
+
+
 ## Personalización
 * [Personalizar la barra de tareas en Windows 11](https://docs.microsoft.com/es-es/windows/configuration/customize-taskbar-windows-11)
 * [Personalizar el menú Inicio de Windows 11](https://docs.microsoft.com/es-es/windows/configuration/customize-start-menu-layout-windows-11)
