@@ -3,9 +3,11 @@
 ## Descarga
 * [Descarga de Windows 11](https://www.microsoft.com/es-mx/software-download/windows11)
 
-# Instalación
+## Instalación
 * [Formas de instalar Windows 11](https://support.microsoft.com/es-es/windows/formas-de-instalar-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e). Incluye cómo instalar Windows 11 en equipos sin TMP 2.0.
 
+## Windows ADK
+* [Download and install the Windows ADK](https://docs.microsoft.com/en-us/windows-hardware/get-started/adk-install)
 
 ## Personalización
 * [Group Policy Settings Reference Spreadsheet for Windows 11 October 2021 Update (21H2)](https://www.microsoft.com/en-us/download/details.aspx?id=103506)
