@@ -3,6 +3,15 @@
 ## Descarga
 * [Descarga de Windows 11](https://www.microsoft.com/es-mx/software-download/windows11)
 
+### Método para descargar la ISO de Windows 11 Enterprise
+1. Descargar [Media Creation Tool](https://www.microsoft.com/es-es/software-download/windows11).
+2. En un Símbolo del sistema ejecutar:
+   ```dosbatch
+   MediaCreationToolW11.exe /Eula Accept /Retail /MediaArch x64 /MediaLangCode es-ES /MediaEdition Enterprise
+   ```
+3. Cuando pida un número de serie introducimos este: NPPR9-FWDCX-D2C8J-H872K-2YT43
+
+
 ## Instalación
 * [Formas de instalar Windows 11](https://support.microsoft.com/es-es/windows/formas-de-instalar-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e). Incluye cómo instalar Windows 11 en equipos sin TMP 2.0.
 
