@@ -9,8 +9,10 @@
    ```dosbatch
    MediaCreationToolW11.exe /Eula Accept /Retail /MediaArch x64 /MediaLangCode es-ES /MediaEdition Enterprise
    ```
-3. Cuando pida una clave de producto introducimos esta: NPPR9-FWDCX-D2C8J-H872K-2YT43
-
+3. Cuando pida una clave de producto introducimos esta: 
+   ```
+   NPPR9-FWDCX-D2C8J-H872K-2YT43
+   ```
 
 ## Instalación
 * [Formas de instalar Windows 11](https://support.microsoft.com/es-es/windows/formas-de-instalar-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e). Incluye cómo instalar Windows 11 en equipos sin TMP 2.0.
