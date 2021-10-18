@@ -9,7 +9,7 @@
    ```dosbatch
    MediaCreationToolW11.exe /Eula Accept /Retail /MediaArch x64 /MediaLangCode es-ES /MediaEdition Enterprise
    ```
-3. Cuando pida un número de serie introducimos este: NPPR9-FWDCX-D2C8J-H872K-2YT43
+3. Cuando pida una clave de producto introducimos esta: NPPR9-FWDCX-D2C8J-H872K-2YT43
 
 
 ## Instalación
