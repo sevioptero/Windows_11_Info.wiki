@@ -24,3 +24,4 @@
 * [Group Policy Settings Reference Spreadsheet for Windows 11 October 2021 Update (21H2)](https://www.microsoft.com/en-us/download/details.aspx?id=103506)
 * [Personalizar la barra de tareas en Windows 11](https://docs.microsoft.com/es-es/windows/configuration/customize-taskbar-windows-11)
 * [Personalizar el menú Inicio de Windows 11](https://docs.microsoft.com/es-es/windows/configuration/customize-start-menu-layout-windows-11)
+* [How to Get the Old Context Menus Back in Windows 11](https://www.howtogeek.com/759449/how-to-get-full-context-menus-in-windows-11s-file-explorer/)
