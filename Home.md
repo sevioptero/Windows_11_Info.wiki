@@ -19,6 +19,7 @@
 
 ## Generic Product Keys
 * [Generic Product Keys to Install or Upgrade Windows 11 Editions](https://www.elevenforum.com/t/generic-product-keys-to-install-or-upgrade-windows-11-editions.3713/)
+* [Claves de producto y activación de cliente del Servicio de administración de claves (KMS) para Windows 10 y Windows 11](https://docs.microsoft.com/es-es/windows-server/get-started/kms-client-activation-keys#windows-11-and-windows-10-semi-annual-channel-versions)
 
 ## Windows ADK
 * [Download and install the Windows ADK](https://docs.microsoft.com/en-us/windows-hardware/get-started/adk-install)
