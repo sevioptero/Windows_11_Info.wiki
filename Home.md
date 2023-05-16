@@ -7,7 +7,7 @@
 1. Descargar [Media Creation Tool](https://www.microsoft.com/es-es/software-download/windows11).
 2. En un Símbolo del sistema ejecutar:
    ```dosbatch
-   MediaCreationToolW11.exe /Eula Accept /Retail /MediaArch x64 /MediaLangCode es-ES /MediaEdition Enterprise
+   MediaCreationTool.exe /Eula Accept /Retail /MediaArch x64 /MediaLangCode es-ES /MediaEdition Enterprise
    ```
 3. Cuando pida una clave de producto introducimos esta: 
    ```
