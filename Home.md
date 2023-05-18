@@ -1,6 +1,7 @@
 # Enlaces
 
 ## Descarga
+* [Descarga de Windows 10](https://www.microsoft.com/es-es/software-download/windows10)
 * [Descarga de Windows 11](https://www.microsoft.com/es-es/software-download/windows11)
 
 ### Método para descargar la ISO de Windows 11 Enterprise
