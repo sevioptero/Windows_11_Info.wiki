@@ -1,7 +1,7 @@
 # Enlaces
 
 ## Descarga
-* [Descarga de Windows 11](https://www.microsoft.com/es-mx/software-download/windows11)
+* [Descarga de Windows 11](https://www.microsoft.com/es-es/software-download/windows11)
 
 ### Método para descargar la ISO de Windows 11 Enterprise
 1. Descargar [Media Creation Tool](https://www.microsoft.com/es-es/software-download/windows11).
