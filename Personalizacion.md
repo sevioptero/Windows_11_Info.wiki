@@ -5,6 +5,7 @@ New-Item -Path "HKCU:\Software\Classes\CLSID\{86ca1aa0-34aa-4e8b-a509-50c905bae2
 Tras esto hay que cerrar sesión o reiniciar Explorer.exe.
 
 Fuente: 
+* [Disable "Show more options" context menu in Windows 11](https://www.elevenforum.com/t/disable-show-more-options-context-menu-in-windows-11.1589)
 * [Enable the Legacy Explorer Context Menu in Windows 11 with PowerShell](https://blog.ironmansoftware.com/powershell-windows-11-context-menu/)
 * [How to Get the Old Context Menus Back in Windows 11](https://www.howtogeek.com/759449/how-to-get-full-context-menus-in-windows-11s-file-explorer/)
 
