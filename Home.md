@@ -17,6 +17,8 @@
 
 ## Instalación
 * [Formas de instalar Windows 11](https://support.microsoft.com/es-es/windows/formas-de-instalar-windows-11-e0edbbfb-cfc5-4011-868b-2ce77ac7c70e). Incluye cómo instalar Windows 11 en equipos sin TMP 2.0.
+* [Flyby11](https://github.com/builtbybel/Flyby11). Script que elimina las restricciones de instalación de Windows 11.
+
 
 ## Generic Product Keys
 * [Generic Product Keys to Install or Upgrade Windows 11 Editions](https://www.elevenforum.com/t/generic-product-keys-to-install-or-upgrade-windows-11-editions.3713/)
