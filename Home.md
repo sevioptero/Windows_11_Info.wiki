@@ -27,3 +27,6 @@
 ## Windows ADK
 * [Download and install the Windows ADK](https://docs.microsoft.com/en-us/windows-hardware/get-started/adk-install)
 
+## Roadmap
+Desde Firefox no carga, desde Edge sí.
+* [https://www.microsoft.com/en-us/windows/business/roadmap](https://www.microsoft.com/en-us/windows/business/roadmap)
